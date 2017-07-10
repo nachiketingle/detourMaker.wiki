@@ -107,5 +107,10 @@ _finishing a usable build_
 _submitting to the App Store_
 * [goals for the week, should be finishing the polish -- demo day on Saturday!]
   * Finish Polishing
-  * 
+  * SUBMIT TO APP STORE
+   * Name
+   * Description
+   * Screenshots
+   * Additional Information
+   * How do I do this?!?!?! :(
 [Back to top ^](#)
