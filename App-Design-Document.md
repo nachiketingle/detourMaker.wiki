@@ -48,7 +48,7 @@ GoogleMaps, Firebase?
    Previous locations cell?
 * View Controllers
   * [list all view controllers you will need]
-  Home - Welcomes the user (Maybe a login to get past results?)
+  Home - Welcomes the user (LoginViewController - Maybe a login to get past results?)
   DestinationList - Allows the user to add destinations and detours
   Map - Shows the map with the route
 * Other Classes
