@@ -71,7 +71,7 @@ _planning your app_
 #### Week 2
 _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
-  Start creating app
+  Finish all tutorials.Start creating app
 #### Week 3
 * [goals for the week]
   Hopefully finish all core parts of the app by end of the week
