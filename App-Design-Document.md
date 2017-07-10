@@ -43,20 +43,27 @@ GoogleMaps, Firebase?
 #### Views, View Controllers, and other Classes
 * Views
   * [list all views you will need]
-   HomeView - Welcomes the user (LoginViewController - Maybe a login to get past results?)
-   LoginView - Login page
-   DestinationListView - Place to add final destination + detours
+   * HomeView - Welcomes the user (LoginViewController - Maybe a login to get past results?)
+   * LoginView - Login page
+   * DestinationListView - Place to add final destination + detours
+   * MapView - Shows map with the route
+   * AttractionsView? - Pop-up that shows the attractions of the place
 * View Controllers
   * [list all view controllers you will need]
-  HomeViewController 
-  DestinationList - Allows the user to add destinations and detours
-  Map - Shows the map with the route
+   * HomeViewController 
+   * ListsViewController
+   * MapViewController
+   * AttractionsViewController
 * Other Classes
   * [list any other classes you will need]
-
+   
 #### Data models
 * [list all Firebase data models your app will need]
-
+  * User?
+    * Username
+    * E-mail
+    * Password
+    * Recent History
 [Back to top ^](#)
 
 ---
@@ -67,11 +74,11 @@ GoogleMaps, Firebase?
 #### Week 1
 _planning your app_
 * [goals for the week]
-  Finish a viable design document
+  Finish a viable design document (Already passed)
 #### Week 2
 _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
-  Finish all tutorials.Start creating app
+  * 
 #### Week 3
 * [goals for the week]
   Hopefully finish all core parts of the app by end of the week
