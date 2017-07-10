@@ -1,11 +1,11 @@
 ## Table of Contents
   * [App Design](#app-design)
-    * [Objective](#objective) Here a user would be able to create new optimal routes which are able to go through different detours.
-    * [Audience](#audience) This is used for the general population of whom could drive and need to go to multiple places. However, others could use this to create their own routes, such as runners or cyclists creating their own paths.
-    * [Experience](#experience) I want 
+    * [Objective](#objective) 
+    * [Audience](#audience) 
+    * [Experience](#experience) 
   * [Technical](#technical)
-    * [Screens](#Screens)
-    * [External services](#external-services)
+    * [Screens](#Screens) 
+    * [External services](#external-services) 
     * [Views, View Controllers, and other Classes](#Views-View-Controllers-and-other-Classes)
   * [MVP Milestones](#mvp-milestones)
     * [Week 1](#week-1)
@@ -21,13 +21,13 @@
 
 #### Objective
 [explain the goal of the app]
-
+Here a user would be able to create new optimal routes which are able to go through different detours. There would no longer be the hassle of trying to create new routes every single time you want to add a detour or add a new destination.
 #### Audience
 [who is this app targeting?]
-
+This is used for the general population of whom could drive and need to go to multiple places. However, others could use this to create their own routes, such as runners or cyclists creating their own paths.
 #### Experience
 [how will your users interact with this app?]
-
+As a general user, I want to be able to create a route once, and not have to touch my phone again. As a traveler, I want to be able to see my route and all my detours as I go along. As a cyclist, I want to easily plan my exercise routes ahead of time.
 [Back to top ^](#)
 
 ---
@@ -36,15 +36,21 @@
 
 #### Screens
 * [list the different screens used in the app]
-
+Homescreen, Routeplanning screen, Map with route
 #### External services
 * [list which APIs or external services will your app use?]
-
+GoogleMaps, Firebase?
 #### Views, View Controllers, and other Classes
 * Views
   * [list all views you will need]
+   Add final destination cell
+   Add detour cell
+   Previous locations cell?
 * View Controllers
   * [list all view controllers you will need]
+  Home - Welcomes the user (Maybe a login to get past results?)
+  DestinationList - Allows the user to add destinations and detours
+  Map - Shows the map with the route
 * Other Classes
   * [list any other classes you will need]
 
@@ -61,17 +67,17 @@
 #### Week 1
 _planning your app_
 * [goals for the week]
-
+  Finish a viable design document
 #### Week 2
 _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
-
+  Start creating app
 #### Week 3
 * [goals for the week]
-
+  Finish all core parts of the app by end of the week
 #### Week 4
 * [goals for the week, should be finishing all core features]
-
+  C
 #### Week 5
 _starting the polish_
 * [goals for the week]
