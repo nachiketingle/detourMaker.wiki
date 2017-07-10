@@ -74,14 +74,14 @@ _finishing a usable build_
   Start creating app
 #### Week 3
 * [goals for the week]
-  Finish all core parts of the app by end of the week
+  Hopefully finish all core parts of the app by end of the week
 #### Week 4
 * [goals for the week, should be finishing all core features]
-  C
+  Probably finish all core features and start polishing.
 #### Week 5
 _starting the polish_
 * [goals for the week]
-
+ Continue polishing, maybe add new features along the way.
 #### Week 6
 _submitting to the App Store_
 * [goals for the week, should be finishing the polish -- demo day on Saturday!]
