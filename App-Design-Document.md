@@ -24,10 +24,10 @@
 Here a user would be able to create new optimal routes which are able to go through different detours. There would no longer be the hassle of trying to create new routes every single time you want to add a detour or add a new destination.
 #### Audience
 [who is this app targeting?]
-This is used for the general population of whom could drive and need to go to multiple places. However, others could use this to create their own routes, such as runners or cyclists creating their own paths.
+The main audience is for those going on trips and wanting to see attractions along the way. This is used for the general population of whom could drive and need to go to multiple places. However, others could use this to create their own routes, such as runners or cyclists creating their own paths.
 #### Experience
 [how will your users interact with this app?]
-As a general user, I want to be able to create a route once, and not have to touch my phone again. As a traveler, I want to be able to see my route and all my detours as I go along. As a cyclist, I want to easily plan my exercise routes ahead of time.
+As a traveler, I want to be able to see my route and all my detours as I go along, alongside being able to see the different attractions. As a general user, I want to be able to create a route once, and not have to touch my phone again.  As a cyclist, I want to easily plan my exercise routes ahead of time.
 [Back to top ^](#)
 
 ---
@@ -43,12 +43,12 @@ GoogleMaps, Firebase?
 #### Views, View Controllers, and other Classes
 * Views
   * [list all views you will need]
-   Add final destination cell
-   Add detour cell
-   Previous locations cell?
+   HomeView - Welcomes the user (LoginViewController - Maybe a login to get past results?)
+   LoginView - Login page
+   DestinationListView - Place to add final destination + detours
 * View Controllers
   * [list all view controllers you will need]
-  Home - Welcomes the user (LoginViewController - Maybe a login to get past results?)
+  HomeViewController 
   DestinationList - Allows the user to add destinations and detours
   Map - Shows the map with the route
 * Other Classes
