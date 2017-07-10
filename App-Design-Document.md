@@ -78,10 +78,23 @@ _planning your app_
 #### Week 2
 _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
-  * 
+  * Finish Design Document (1 Day / 3 hours)
+  * Create Login/Registration
+   * Login Screen (1 hour)
+   * Connecting with Firebase (3 hours)
+   * E-Mail Auth (Maybe more [Google, Facebook, etc.]) (3 hours)
+  * Create Destination List (3 days?)
+   * Screen (1 day)
+   * Storing lists logic w/ Firebase (3-4 hours)
+   * Figuring out backend structure / implementing it (a LOT of time [ rest of week ])
 #### Week 3
 * [goals for the week]
-  Hopefully finish all core parts of the app by end of the week
+  * Finish Destination List
+    * 
+  * Implementing Google maps API
+   * Go through API/JSON tutorial (1 day)
+   * Implement Google Maps API for single destination (2-3 hours)
+   * Implement Google Maps API for several destination (2 hours) (Should be easier once I did one, ...right?)
 #### Week 4
 * [goals for the week, should be finishing all core features]
   Probably finish all core features and start polishing.
