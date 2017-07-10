@@ -13,7 +13,6 @@
     * [Week 3](#week-3)
     * [Week 4](#week-4)
     * [Week 5](#week-5)
-    * [Week 6](#week-6)
 
 ---
 
@@ -28,6 +27,7 @@ The main audience is for those going on trips and wanting to see attractions alo
 #### Experience
 [how will your users interact with this app?]
 As a traveler, I want to be able to see my route and all my detours as I go along, alongside being able to see the different attractions. As a general user, I want to be able to create a route once, and not have to touch my phone again.  As a cyclist, I want to easily plan my exercise routes ahead of time.
+
 [Back to top ^](#)
 
 ---
@@ -64,6 +64,7 @@ GoogleMaps, Firebase?
     * E-mail
     * Password
     * Recent History
+
 [Back to top ^](#)
 
 ---
@@ -113,4 +114,5 @@ _submitting to the App Store_
    * Screenshots
    * Additional Information
    * How do I do this?!?!?! :(
+
 [Back to top ^](#)
