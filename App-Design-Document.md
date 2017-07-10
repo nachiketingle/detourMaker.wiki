@@ -91,19 +91,21 @@ _finishing a usable build_
 * [goals for the week]
   * Finish Destination List
     * 
-  * Implementing Google maps API
+  * Implementing Google maps API (No polish)
    * Go through API/JSON tutorial (1 day)
-   * Implement Google Maps API for single destination (2-3 hours)
-   * Implement Google Maps API for several destination (2 hours) (Should be easier once I did one, ...right?)
+   * Implement Google Maps API for single destination (4 hours)
+   * Implement Google Maps API for several destination (3 hours) (Should be easier once I did one, ...right?)
+  * Implement Google Search API (No polish) (1.5 day)
+   * 
 #### Week 4
 * [goals for the week, should be finishing all core features]
-  Probably finish all core features and start polishing.
+  * Finish all API implementations (1 day)
+  * Start polishing app (2 days)
+   * Refactoring code
+   * Make it look professional
 #### Week 5
-_starting the polish_
-* [goals for the week]
- Continue polishing, maybe add new features along the way.
-#### Week 6
 _submitting to the App Store_
 * [goals for the week, should be finishing the polish -- demo day on Saturday!]
-
+  * Finish Polishing
+  * 
 [Back to top ^](#)
