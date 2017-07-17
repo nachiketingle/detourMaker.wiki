@@ -72,39 +72,44 @@ GoogleMaps, Firebase?
 ### MVP Milestones
 [The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
-#### Week 1
+#### Week 3
 _planning your app_
 * [goals for the week]
-  Finish a viable design document (Already passed)
-#### Week 2
+  *At Hawaii
+  *Finish a viable design document (Already passed)
+#### Week 4
 _finishing a usable build_
-* [goals for the week, should be finishing a usable app]
+* Implementing Google maps API (No polish)
+   * Go through API/JSON tutorial (2 days)
+   * Implement Google Maps API for map / markers
+   * Implement the API for map
+   * API for images of the places
+   * 
+
+* 
   * Finish Design Document (1 Day / 3 hours)
   * Create Login/Registration
    * Login Screen (1 hour)
    * Connecting with Firebase (3 hours)
    * E-Mail Auth (Maybe more [Google, Facebook, etc.]) (3 hours)
-  * Create Destination List (3 days?)
-   * Screen (1 day)
-   * Storing lists logic w/ Firebase (3-4 hours)
-   * Figuring out backend structure / implementing it (a LOT of time [ rest of week ])
-#### Week 3
+  
+#### Week 5
 * [goals for the week]
   * Finish Destination List
     * 
-  * Implementing Google maps API (No polish)
-   * Go through API/JSON tutorial (1 day)
-   * Implement Google Maps API for single destination (4 hours)
-   * Implement Google Maps API for several destination (3 hours) (Should be easier once I did one, ...right?)
-  * Implement Google Search API (No polish) (1.5 day)
-   * 
-#### Week 4
+  
+
+  * Create Destination List (3 days?)
+   * Screen (1 day)
+   * Storing lists logic (3-4 hours)
+   * Figuring out backend structure / implementing it (a LOT of time [ rest of week ])
+#### Week 6
 * [goals for the week, should be finishing all core features]
   * Finish all API implementations (1 day)
   * Start polishing app (2 days)
    * Refactoring code
    * Make it look professional
-#### Week 5
+#### Week 7
 _submitting to the App Store_
 * [goals for the week, should be finishing the polish -- demo day on Saturday!]
   * Finish Polishing
