@@ -84,25 +84,14 @@ _finishing a usable build_
    * Implement Google Maps API for map / markers
    * Implement the API for map
    * API for images of the places
-   * 
-
-* 
   * Finish Design Document (1 Day / 3 hours)
-  * Create Login/Registration
-   * Login Screen (1 hour)
-   * Connecting with Firebase (3 hours)
-   * E-Mail Auth (Maybe more [Google, Facebook, etc.]) (3 hours)
   
 #### Week 5
 * [goals for the week]
-  * Finish Destination List
-    * 
-  
+ * Continue working with the APIs
+   * Adding 
+ * Implementing Alamofire
 
-  * Create Destination List (3 days?)
-   * Screen (1 day)
-   * Storing lists logic (3-4 hours)
-   * Figuring out backend structure / implementing it (a LOT of time [ rest of week ])
 #### Week 6
 * [goals for the week, should be finishing all core features]
   * Finish all API implementations (1 day)
