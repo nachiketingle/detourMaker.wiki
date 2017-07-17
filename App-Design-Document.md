@@ -80,17 +80,22 @@ _planning your app_
 #### Week 4
 _finishing a usable build_
 * Implementing Google maps API (No polish)
-   * Go through API/JSON tutorial (2 days)
-   * Implement Google Maps API for map / markers
-   * Implement the API for map
-   * API for images of the places
+   * Go through API/JSON tutorial (2 days) finished 
+   * Implement Google Maps API for map / markers  finished
+   * Implement the API for map  finished
+   * API for images of the places  finished?
   * Finish Design Document (1 Day / 3 hours)
   
 #### Week 5
 * [goals for the week]
+ * Implementing Alamofire? / Refactoring code
+   * Start with images (2 hrs)
+   * use for destination routes (4 hrs)
+   * perhaps change all code to include Alamofire? (6-7hrs over 3 days?)
  * Continue working with the APIs
-   * Adding 
- * Implementing Alamofire
+   * Adding destination routes (with previous stuff)
+ * Work on home screen
+  * List of destinations (2 hours) finished
 
 #### Week 6
 * [goals for the week, should be finishing all core features]
@@ -98,6 +103,7 @@ _finishing a usable build_
   * Start polishing app (2 days)
    * Refactoring code
    * Make it look professional
+
 #### Week 7
 _submitting to the App Store_
 * [goals for the week, should be finishing the polish -- demo day on Saturday!]
