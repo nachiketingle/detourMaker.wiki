@@ -59,7 +59,7 @@ GoogleMaps, Firebase?
    
 #### Data models
 * [list all Firebase data models your app will need]
-  * User?
+  * User? Probably not...
     * Username
     * E-mail
     * Password
@@ -91,7 +91,8 @@ _finishing a usable build_
  * Implementing Alamofire? / Refactoring code
    * Start with images (2 hrs)
    * use for destination routes (4 hrs)
-   * perhaps change all code to include Alamofire? (6-7hrs over 3 days?)
+   * perhaps change all code to include Alamofire? (10 - 12 hrs over 3 days?)
+     * includes map, markers, images, and routes
  * Continue working with the APIs
    * Adding destination routes (with previous stuff)
  * Work on home screen
